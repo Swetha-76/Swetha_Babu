@@ -1,1 +1,1 @@
-# Swetha_Babu
+Business Data Analyst with 8+ years of experience turning complex data into actionable insights. Skilled in Power BI, SQL, Excel, and Salesforce, I specialize in building dashboards, optimizing sales performance, and enabling data-driven decision-making. I am passionate about transforming data into strategic value that drives business growth.
